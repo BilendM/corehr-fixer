@@ -1,36 +1,56 @@
+.corehr-controls-container {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
 .corehr-copy-btn {
   background-color: #007bff;
   color: white;
   border: none;
   border-radius: 3px;
-  padding: 2px 8px;
-  margin-left: 8px;
+  padding: 3px 8px;
   cursor: pointer;
   font-size: 11px;
   font-family: sans-serif;
   font-weight: bold;
+  line-height: normal;
 }
 
 .corehr-copy-btn:hover {
   background-color: #0056b3;
 }
 
-.corehr-floating-btn {
+.corehr-direct-link {
+  background-color: #ac78ec;
+  color: white !important;
+  border-radius: 3px;
+  padding: 3px 8px;
+  font-size: 11px;
+  font-family: sans-serif;
+  font-weight: bold;
+  text-decoration: none;
+  line-height: normal;
+}
+
+.corehr-direct-link:hover {
+  background-color: #5a6268;
+  color: white;
+  text-decoration: none;
+}
+
+.corehr-floating-container {
   position: fixed;
   top: 20px;
   right: 20px;
   z-index: 9999;
-  background-color: #28a745;
-  color: white;
-  padding: 10px 15px;
+  background-color: white;
+  padding: 10px;
   border-radius: 5px;
-  border: none;
-  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
-  font-family: sans-serif;
-  font-weight: bold;
-  cursor: pointer;
-}
-
-.corehr-floating-btn:hover {
-  background-color: #218838;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+  border: 1px solid #ddd;
+  display: flex;
+  gap: 10px;
 }
