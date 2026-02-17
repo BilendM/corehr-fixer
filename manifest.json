@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "CoreHR Link Fixer",
+  "version": "1.0",
+  "description": "Adds 'Copy Link' buttons to CoreHR job portals (UCC, NUIG, etc).",
+  "permissions": ["clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": ["*://my.corehr.com/*"],
+      "js": ["content.js"],
+      "css": ["styles.css"]
+    }
+  ]
+}

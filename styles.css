@@ -1,0 +1,36 @@
+.corehr-copy-btn {
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  padding: 2px 8px;
+  margin-left: 8px;
+  cursor: pointer;
+  font-size: 11px;
+  font-family: sans-serif;
+  font-weight: bold;
+}
+
+.corehr-copy-btn:hover {
+  background-color: #0056b3;
+}
+
+.corehr-floating-btn {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 9999;
+  background-color: #28a745;
+  color: white;
+  padding: 10px 15px;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-family: sans-serif;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.corehr-floating-btn:hover {
+  background-color: #218838;
+}
